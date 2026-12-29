@@ -1,6 +1,6 @@
 # Sandbox Foundations
 
-Foundational experiments exploring Linux process lifecycle management, systems programming in Rust, kernel namespaces, and Bubblewrap sandboxing.
+
 
 ## Repository Structure
 - `01-linux-processes/`: C programs demonstrating `fork()`, `execvp()`, `waitpid()`, zombie observation, and `sigaction()` (`SIGTERM` vs `SIGKILL`), plus `NOTES.md`.
