@@ -1,0 +1,13 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# Compiled C binaries
+01-linux-processes/fork_exec_wait
+01-linux-processes/signals_demo
+*.o
+*.out
+
+# VS Code & OS metadata
+.vscode/
+.DS_Store
